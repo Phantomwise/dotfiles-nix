@@ -10,11 +10,11 @@ export def mac-speakers [] {
 }
 
 export def mac-earbuds-black [] {
-	open /etc/nixos/secrets/MAC/bluetooth/JBES-A9-Black.txt | str trim
+	open /etc/nixos/secrets/MAC/bluetooth/JBES_A9_Black.txt | str trim
 }
 
 export def mac-earbuds-white [] {
-	open /etc/nixos/secrets/MAC/bluetooth/JBES-A9-White.txt | str trim
+	open /etc/nixos/secrets/MAC/bluetooth/JBES_A9_White.txt | str trim
 }
 
 export def btcs [] {
