@@ -9,3 +9,6 @@
 
 # Rofi games box art
 **/home/.config/rofi-games/box-art/*.*
+
+# Logs
+*.log
