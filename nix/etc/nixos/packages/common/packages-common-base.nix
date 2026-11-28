@@ -41,6 +41,8 @@
 		pciutils                    # Collection of programs for inspecting and manipulating configuration of PCI devices
 		nix-du                      # Tool to determine which gc-roots take space in your nix store
 		nix-tree                    # Interactively browse a Nix store paths dependencies
+		getmail6                    # Program for retrieving mail
+		aerc                        # Email client for your terminal
 
 		### CLI EYECANDY ###
 		cmatrix                     # Simulates the falling characters theme from The Matrix movie
