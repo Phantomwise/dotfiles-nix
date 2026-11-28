@@ -43,6 +43,8 @@
 		nix-tree                    # Interactively browse a Nix store paths dependencies
 		getmail6                    # Program for retrieving mail
 		aerc                        # Email client for your terminal
+		maildrop                    # Mail filter/mail delivery agent that is used by the Courier Mail Server
+		mblaze                      # Unix utilities for processing and interacting with mail messages which are stored in maildir folders
 
 		### CLI EYECANDY ###
 		cmatrix                     # Simulates the falling characters theme from The Matrix movie
