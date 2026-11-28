@@ -22,6 +22,7 @@
 		protontricks
 		winetricks
 		weidu                    # InfinityEngine Modding Engine
+		r2modman                 # Unofficial Thunderstore mod manager
 
 		### GAMES ###
 		angband                  # Single-player roguelike dungeon exploration game
