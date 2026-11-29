@@ -20,7 +20,7 @@ rclone-all:
 	@echo -e "\033[1;33mSyncing Firefox to Sync folder\033[0m"
 	rclone sync -v /home/phantomwise/.config/mozilla/firefox $(SYNC_SRC_DIR)/Additional/Firefox
 	$(MAKE) rclone
-	$(MAKE) rclone-vim
+	$(MAKE) rclone-zim
 
 rclone-zim:
 	@echo -e "\033[1;33mSyncing vim archives\033[0m"
