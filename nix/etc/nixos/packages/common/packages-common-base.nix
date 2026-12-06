@@ -6,9 +6,9 @@
 	nixpkgs.config.allowUnfree = true;
 
 	nixpkgs.config.permittedInsecurePackages = [
-		"ventoy-1.1.12"
+		"ventoy-1.1.18"
 		"mbedtls-2.28.10"
-		"electron-41.10.7"
+		# "electron-41.10.7"
 	];
 
 	# List packages installed in system profile. To search, run:
@@ -212,14 +212,14 @@
 		deltachat-desktop           # Email-based instant messaging for Desktop
 		discord                     # All-in-one cross-platform voice and text chat for gamers
 		# discord-canary              # All-in-one cross-platform voice and text chat for gamers
-		hexchat                     # Popular and easy to use graphical IRC (chat) client
+		# hexchat                     # Popular and easy to use graphical IRC (chat) client # error: 'hexchat' has been removed due to being archived upstream and relying on gtk2.
 		i2p                         # Applications and router for I2P, anonymity over the Internet
 		keepassxc                   # Offline password manager with many features
 		libreoffice                 # Comprehensive, professional-quality productivity suite, a variant of openoffice.org
 		qbittorrent                 # Featureful free software BitTorrent client
 		stoat-desktop               # Open source user-first chat platform
 		synology-drive-client       # Desktop application to synchronize files and folders between the computer and the Synology Drive server
-		zotero                      # Collect, organize, cite, and share your research sources
+		# zotero                      # Collect, organize, cite, and share your research sources
 		# calibre                   # Comprehensive e-book software
 		# tartube-yt-dlp              # GUI front-end for youtube-dl
 		visidata                    # Interactive terminal multitool for tabular data
