@@ -34,6 +34,7 @@
 			hoogle                  # Haskell API Search
 			pretty-simple           # pretty printer for data types with a 'Show' instance
 			random                  # Pseudo-random number generation
+			split                   # Combinator library for splitting lists
 			texts                   # None
 			yaml                    # Support for parsing and rendering YAML documents
 			pandoc                  # Conversion between markup formats
