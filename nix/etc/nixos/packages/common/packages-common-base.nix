@@ -41,10 +41,6 @@
 		pciutils                    # Collection of programs for inspecting and manipulating configuration of PCI devices
 		nix-du                      # Tool to determine which gc-roots take space in your nix store
 		nix-tree                    # Interactively browse a Nix store paths dependencies
-		getmail6                    # Program for retrieving mail
-		aerc                        # Email client for your terminal
-		maildrop                    # Mail filter/mail delivery agent that is used by the Courier Mail Server
-		mblaze                      # Unix utilities for processing and interacting with mail messages which are stored in maildir folders
 
 		### CLI EYECANDY ###
 		cmatrix                     # Simulates the falling characters theme from The Matrix movie
@@ -204,6 +200,13 @@
 		rubyripper                  # High quality CD audio ripper
 		whipper                     # CD ripper aiming for accuracy over speed
 
+		### I HATE EMAIL
+		evolution                   # Personal information management application that provides integrated mail, calendaring and address book functionality
+		getmail6                    # Program for retrieving mail
+		aerc                        # Email client for your terminal
+		maildrop                    # Mail filter/mail delivery agent that is used by the Courier Mail Server
+		mblaze                      # Unix utilities for processing and interacting with mail messages which are stored in maildir folders
+
 		### MISC GUI ###
 		bulky                       # Bulk rename app
 		deltachat-desktop           # Email-based instant messaging for Desktop
@@ -217,7 +220,6 @@
 		stoat-desktop               # Open source user-first chat platform
 		synology-drive-client       # Desktop application to synchronize files and folders between the computer and the Synology Drive server
 		zotero                      # Collect, organize, cite, and share your research sources
-		evolution                   # Personal information management application that provides integrated mail, calendaring and address book functionality
 		# calibre                   # Comprehensive e-book software
 		# tartube-yt-dlp              # GUI front-end for youtube-dl
 		visidata                    # Interactive terminal multitool for tabular data
