@@ -7,8 +7,6 @@
 
 	nixpkgs.config.permittedInsecurePackages = [
 		"ventoy-1.1.18"
-		"mbedtls-2.28.10"
-		# "electron-41.10.7"
 	];
 
 	# List packages installed in system profile. To search, run:
