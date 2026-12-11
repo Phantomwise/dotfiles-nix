@@ -54,7 +54,7 @@ end)
 swayimg.imagelist.order = "numeric"        -- list order
 swayimg.imagelist.reverse = false          -- reverse order
 swayimg.imagelist.recursive = false        -- recursive directory reading
-swayimg.imagelist.adjacent = false         -- add adjacent files from same dir
+swayimg.imagelist.adjacent = true          -- add adjacent files from same dir
 swayimg.imagelist.fsmon = true             -- enable file system monitoring
 
 --------------------------------------------------------------------------------
