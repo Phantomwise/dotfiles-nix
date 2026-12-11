@@ -262,8 +262,11 @@ def get_output_filename(input_file):
 def remux_to_mkv(input_file, output_file, metadata):
     """Remux input file to MKV with metadata."""
     try:
-        cmd = ["ffmpeg", "-i", input_file, "-c", "copy", "-f", "matroska"]
-        
+        cmd = [
+            "ffmpeg", "-hide_banner", "-loglevel", "error",
+            "-i", input_file, "-c", "copy", "-f", "matroska",
+        ]
+
         # Add YouTube metadata to container info (not tags)
         if metadata.get("title"):
             cmd.extend(["-metadata", f"title={metadata['title']}"])
@@ -273,18 +276,25 @@ def remux_to_mkv(input_file, output_file, metadata):
             cmd.extend(["-metadata", f"description={metadata['description']}"])
         if metadata.get("date"):
             cmd.extend(["-metadata", f"date={metadata['date']}"])
-            
+
         cmd.append(output_file)
-        
-        result = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
-        
+
+        result = subprocess.run(
+            cmd,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+        )
+
         if result.returncode == 0:
             logger.success("File remuxed to MKV successfully")
             return True
         else:
             logger.error("ffmpeg failed (rc=%s): %s", result.returncode, result.stderr.strip())
             return False
-            
+
     except Exception as e:
         logger.error("Exception during remux: %s", e)
         return False
